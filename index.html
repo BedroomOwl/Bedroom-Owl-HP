@@ -50,7 +50,7 @@
 
      <div class="news-list">
 
-     </a href="news./news01.html" class="news-item">
+     </a href="news/news01.html" class="news-item">
         <span class="news-date">2026.12.08</span>
         <span>HP開設のお知らせ</span>
        </a>
@@ -64,13 +64,12 @@
         <p class="section-note">ご依頼・お問い合わせはこちらから。</p>
       </div>
       <a href="mailto:bedroomowl118@gmail.com"
-         class="contact-Button" >
+         class="contact-button" >
           ✉️Send Message
         </a>
     </section>
   </main>
     
-  </section>
   <footer>
     <div class="wrap footer-inner">
       <span id="footer-name">Bedroom Owl</span>
@@ -124,62 +123,6 @@
 
 
     };
-
-    const socialList = document.getElementById("social-list");
-    for (const item of siteConfig.socials) {
-      const link = document.createElement("a");
-      link.className = "social-link";
-      link.href = item.url;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      link.setAttribute("aria-label", `${item.name}（新しいタブで開きます）`);
-      const icon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-      icon.classList.add("social-icon");
-      icon.setAttribute("viewBox", "0 0 24 24");
-      icon.setAttribute("aria-hidden", "true");
-      icon.setAttribute("focusable", "false");
-      const iconPath = document.createElementNS("http://www.w3.org/2000/svg", "path");
-      iconPath.setAttribute("d", socialIconPaths[item.icon] || socialIconPaths.link);
-      icon.append(iconPath);
-      const name = document.createElement("span");
-      name.className = "social-name";
-      name.textContent = item.name;
-      const handle = document.createElement("span");
-      handle.className = "social-handle";
-      handle.textContent = item.label;
-      const copy = document.createElement("span");
-      copy.className = "social-copy";
-      copy.append(name, handle);
-      link.append(icon, copy);
-      socialList.append(link);
-    }
-
-    const infoList = document.getElementById("info-list");
-    if (siteConfig.information.length === 0) {
-      const empty = document.createElement("p");
-      empty.className = "empty-state";
-      empty.textContent = "現在掲載中のお知らせはありません。";
-      infoList.append(empty);
-    } else {
-      for (const item of siteConfig.information) {
-        const card = document.createElement("article");
-        card.className = "info-card";
-        const date = document.createElement("p");
-        date.className = "info-date";
-        date.textContent = item.date;
-        const title = document.createElement("h3");
-        title.className = "info-title";
-        title.textContent = item.title;
-        card.append(date, title);
-        if (item.body) {
-          const body = document.createElement("p");
-          body.className = "info-body";
-          body.textContent = item.body;
-          card.append(body);
-        }
-        infoList.append(card);
-      }
-    }
 
     if (siteConfig.headerImage) {
       const coverFrame = document.getElementById("cover-frame");

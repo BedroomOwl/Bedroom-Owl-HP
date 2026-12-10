@@ -142,4 +142,25 @@
         font-weight: 650;
     }
 
+    .news-detail {
+        max-width: 800px;
+        margin: 60px auto;
+        padding: 0 24px;
+        line-height: 1.8;
+    }
+
+    .news-detail h1 {
+        font-size: 28px;
+        letter-spacing: 0;
+    }
+
+    .news-image {
+      display: block;
+      width: 100%
+      max-width: 500px;
+      height: auto;
+      margin: 24px auto;
+      border-radius: 8px;
+    }
+
   

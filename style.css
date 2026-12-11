@@ -163,4 +163,49 @@
       border-radius: 8px;
     }
 
+#profile {
+      margin-top:28px;
+      margin-bottom: 40px;
+    }
+
+    .profile-card {
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .profile-name {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 650;
+    }
+
+    .profile-role {
+      margin: 6px 0 16px;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .profile-description {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
+    @media (max-width: 640px) {
+      .header-inner {
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+    }
+
   

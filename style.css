@@ -352,4 +352,45 @@
   }
 }
 
+
+/* 楽曲説明欄 */
+
+.music-description {
+  max-width: 600px;
+  margin: 32px auto 0;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.music-description-title {
+  margin: 0 0 16px;
+  color: var(--accent);
+  font-size: 18px;
+  font-weight: 650;
+}
+
+.music-description-text {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.9;
+  text-align: center;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 640px) {
+  .music-description {
+    padding: 20px 16px;
+  }
+
+  .music-description-text {
+    font-size: 14px;
+  }
+}
+
+
   

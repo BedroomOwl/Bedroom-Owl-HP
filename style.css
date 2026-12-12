@@ -208,4 +208,81 @@
       }
     }
 
+#discography {
+      margin-top: 40px;
+      margin-bottom: 40px;
+    }
+
+    .discography-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .music-card {
+      display: block;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    .music-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+    }
+
+    .music-jacket {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+    }
+
+    .music-copy {
+      padding: 16px;
+    }
+
+    .music-type {
+      margin: 0 0 6px;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .music-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 650;
+    }
+
+    .music-date {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .music-detail {
+      margin: 12px 0 0;
+      color: var(--accent);
+      font-size: 12px;
+    }
+    
+  @media (max-width: 640px) {
+    .discography-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .music-copy {
+      padding: 12px;
+    }
+
+    .music-title {
+      font-size: 14px;
+    }
+  }
   

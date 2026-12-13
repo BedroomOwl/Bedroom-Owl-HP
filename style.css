@@ -392,5 +392,10 @@
   }
 }
 
+@media (min-width: 641px) {
+  .cover-image {
+    object-position: center 60%
+  }
+}
 
   

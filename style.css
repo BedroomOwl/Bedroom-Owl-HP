@@ -405,4 +405,41 @@ body {
   background-attachment: fixed;
 }
 
+/* 歌詞画像 */
+
+.music-lyrics {
+  margin: 40px auto 0;
+  text-align: center;
+}
+
+.music-lyrics-title {
+  margin-bottom: 20px;
+  font-size: 18px;
+  color: var(--accent);
+}
+
+.music-lyrics-image {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  cursor: zoom-in;
+  transition: 0.2s;
+}
+
+.music-lyrics-image:hover {
+  opacity: 0.85;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 640px) {
+  .music-lyrics-image {
+    max-width: 100%;
+  }
+}
+
   

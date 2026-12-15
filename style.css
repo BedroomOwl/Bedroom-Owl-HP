@@ -706,11 +706,21 @@ footer,
 
 /* プロフィールアイコンの位置調整 */
 
-.hero-row .avatar-frame {
-  align-self: flex-start;
-  margin-top: 20px;
+/* PC用 */
+@media (min-width: 641px) {
+  .hero-row .avatar-frame {
+    align-self: flex-start;
+    margin-top: 20px;
+  }
 }
 
-
+/* スマートフォン用 */
+@media (max-width: 640px) {
+  .hero-row .avatar-frame {
+    align-self: flex-start;
+    margin-top: 0px;
+    transform: translateY(-20px);
+  }
+}
 
   

@@ -727,14 +727,18 @@ footer,
 
 /* 秘密の部屋 */
 
+
 body.secret-room {
   min-height: 100vh;
-  background: radial-gradient(
-    ellipse at top,
-    #26354b,
-    #10151f 75%
-  );
+
+  background-color: #10151f;
+  background-image: url("images/secret.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
+
 
 .secret-room-main {
   max-width: 700px;

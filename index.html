@@ -298,6 +298,20 @@ if ("IntersectionObserver" in window) {
 const currentHour = new Date().getHours();
 const greeting = document.getElementById("time-greeting");
 
+
+<!-- デジタル時計 -->
+
+<div class="bedroom-clock">
+
+  <p id="clock-date" class="clock-date"></p>
+
+  <p id="clock-time" class="clock-time"></p>
+
+  <p class="clock-label">LOCAL TIME</p>
+
+</div>
+
+
 if (currentHour >= 5 && currentHour < 11) {
   greeting.textContent =
     "☀ Good morning. Have a lovely day.";
@@ -454,6 +468,52 @@ secretButton.addEventListener("click", () => {
 
 </script>
 
+
+<script>
+
+// リアルタイム時計
+
+function updateBedroomClock() {
+
+  const now = new Date();
+
+  // 時刻を取得
+
+  const time = now.toLocaleTimeString("ja-JP", {
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+    hour12: false
+  });
+
+  // 日付を取得
+
+  const date = now.toLocaleDateString("en-GB", {
+    year: "numeric",
+    month: "short",
+    day: "numeric",
+    weekday: "short"
+  });
+
+  // 時計に反映
+
+  document.getElementById("clock-time")
+    .textContent = time;
+
+  document.getElementById("clock-date")
+    .textContent = date;
+
+}
+
+// ページを開いた瞬間に表示
+
+updateBedroomClock();
+
+// 1秒ごとに更新
+
+setInterval(updateBedroomClock, 1000);
+
+</script>
 
 </body>
 </html>

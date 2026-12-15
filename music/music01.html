@@ -96,5 +96,16 @@
     </div>
   </footer>
 
+<script>
+  // 消灯・点灯状態を引き継ぐ
+
+  const savedLightMode = localStorage.getItem("lightMode");
+
+  document.body.classList.toggle(
+    "dark-mode",
+    savedLightMode === "dark"
+  );
+</script>
+
 </body>
 </html>

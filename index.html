@@ -38,6 +38,7 @@
           <p class="eyebrow">Official Website</p>
           <h1 id="site-title">Bedroom Owl</h1>
           <p class="intro">Welcome to my bedroom! Make yourself at home.</p>
+          <p id="time-greeting" class="time-greeting"></p>
         </div>
       </div>
     </section>
@@ -282,6 +283,29 @@ if ("IntersectionObserver" in window) {
     element.classList.add("fade-in");
     fadeObserver.observe(element);
   });
+}
+
+
+// 時間帯別メッセージ
+
+const currentHour = new Date().getHours();
+const greeting = document.getElementById("time-greeting");
+
+if (currentHour >= 5 && currentHour < 11) {
+  greeting.textContent =
+    "☀ Good morning. Have a lovely day.";
+
+} else if (currentHour >= 11 && currentHour < 18) {
+  greeting.textContent =
+    "☕ Good afternoon. Take it easy.";
+
+} else if (currentHour >= 18 && currentHour < 23) {
+  greeting.textContent =
+    "☾ Good evening. Make yourself comfortable.";
+
+} else {
+  greeting.textContent =
+    "✦ Good night. Enjoy the quiet hours.";
 }
 
   </script>

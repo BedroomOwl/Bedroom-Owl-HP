@@ -468,4 +468,21 @@ body {
 }
 
 
+/* 時間帯別メッセージ */
+
+.time-greeting {
+  margin: 12px 0 0;
+  color: #316f87;
+  font-size: 16px;
+  font-style: italic;
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 640px) {
+  .time-greeting {
+    font-size: 14px;
+  }
+}
+
+
   

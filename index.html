@@ -22,6 +22,12 @@
         <a href="#information">Information</a>
         <a href="#contact">Contact</a>
       </nav>
+
+      <button id="light-toggle" class="light-toggle"
+              type="button" aria-pressed="false">
+        ☾ Lights OFF
+      </button>
+
     </div>
   </header>
 
@@ -308,6 +314,40 @@ if (currentHour >= 5 && currentHour < 11) {
   greeting.textContent =
     "✦ Good night. Enjoy the quiet hours.";
 }
+
+
+// 消灯・点灯モード
+
+const lightToggle = document.getElementById("light-toggle");
+
+function updateLightMode(isDark) {
+  document.body.classList.toggle("dark-mode", isDark);
+
+  lightToggle.textContent = isDark
+    ? "☀ Lights ON"
+    : "☾ Lights OFF";
+
+  lightToggle.setAttribute("aria-pressed", String(isDark));
+}
+
+// 前回の設定を読み込む
+
+const savedLightMode = localStorage.getItem("lightMode");
+
+updateLightMode(savedLightMode === "dark");
+
+// ボタンを押したときの処理
+
+lightToggle.addEventListener("click", () => {
+  const isDark = !document.body.classList.contains("dark-mode");
+
+  updateLightMode(isDark);
+
+  localStorage.setItem(
+    "lightMode",
+    isDark ? "dark" : "light"
+  );
+});
 
   </script>
 </body>

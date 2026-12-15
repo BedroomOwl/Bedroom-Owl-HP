@@ -486,4 +486,81 @@ body {
 }
 
 
+/* 消灯・点灯モード */
+
+.light-toggle {
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: 0.3s ease;
+}
+
+.light-toggle:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* 消灯時のカラーパレット */
+
+body.dark-mode {
+  color-scheme: dark;
+
+  --bg: #151c29;
+  --surface: #202a3a;
+  --text: #e5eaf2;
+  --muted: #a1adbf;
+  --line: #344054;
+  --accent: #8bbbd5;
+  --accent-soft: #2c3d50;
+  --focus: #8bbbd5;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+
+  background-color: var(--bg);
+  background-image: none;
+}
+
+/* 黒文字の部分を消灯時に変更 */
+
+body.dark-mode .intro,
+body.dark-mode .profile-description {
+  color: var(--text);
+}
+
+body.dark-mode .time-greeting {
+  color: var(--accent);
+}
+
+/* 滑らかな色の切り替え */
+
+body,
+header,
+footer,
+.profile-card,
+.social-link,
+.music-card,
+.news-item,
+.info-card,
+.music-description,
+.light-toggle {
+  transition: background-color 0.6s ease,
+              color 0.6s ease,
+              border-color 0.6s ease,
+              transform 0.2s ease;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 640px) {
+  .light-toggle {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+}
+
+
   

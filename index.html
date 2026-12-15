@@ -374,17 +374,30 @@ lightToggle.addEventListener("click", () => {
 
 <script>
 
-// 隠しメッセージの一覧
+
+// 点灯時のメッセージ
 
 const secretMessages = [
   "今を噛み締めて笑おうね",
-  "今日もお疲れさまです。",
-  "マイ スウィート個人事業主",
+  "いってらっしゃい",
   "作曲中です...",
   "十全です...",
-  "秘密は甘いもの...",
   "Bedroom Owlって変な名前だよね わかる",
+  "秘密は甘いもの",
+  "マイ スウィート個人事業主",
   "Zzz..."
+];
+
+// 消灯時限定のメッセージ
+
+const darkSecretMessages = [
+  "朝までムーンライト",
+  "君もフクロウか?",
+  "寝室はPCの明かりで満たされてます...",
+  "薬と珈琲を飲み干す夜半",
+  "夜も作曲中です...",
+  "おやすみなさい。明日も笑顔で、幸せに。",
+  "やあ、みんな、アンニュイな夜をお過ごしかな?",
 ];
 
 const secretButton =
@@ -393,28 +406,38 @@ const secretButton =
 const secretMessage =
   document.getElementById("secret-message");
 
-let lastMessage = -1;
+let lastMessage = "";
 let secretTimer;
 
 // 画像をクリックしたとき
 
 secretButton.addEventListener("click", () => {
 
-  let randomIndex;
+  // 現在の消灯・点灯状態を確認
+
+  const isDark =
+    document.body.classList.contains("dark-mode");
+
+  // 状態に応じてメッセージを切り替える
+
+  const messages = isDark
+    ? darkSecretMessages
+    : secretMessages;
+
+  let selectedMessage;
 
   do {
-    randomIndex = Math.floor(
-      Math.random() * secretMessages.length
-    );
+    selectedMessage = messages[
+      Math.floor(Math.random() * messages.length)
+    ];
   } while (
-    randomIndex === lastMessage &&
-    secretMessages.length > 1
+    selectedMessage === lastMessage &&
+    messages.some(message => message !== lastMessage)
   );
 
-  lastMessage = randomIndex;
+  lastMessage = selectedMessage;
 
-  secretMessage.textContent =
-    secretMessages[randomIndex];
+  secretMessage.textContent = selectedMessage;
 
   secretMessage.classList.add("show");
 
@@ -427,6 +450,7 @@ secretButton.addEventListener("click", () => {
   }, 5000);
 
 });
+
 
 </script>
 

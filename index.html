@@ -40,12 +40,23 @@
         <div class="avatar-frame" id="avatar-frame" hidden>
           <img class="profile-avatar" id="profile-avatar" alt="">
         </div>
-        <div class="hero-copy">
-          <p class="eyebrow">Official Website</p>
-          <h1 id="site-title">Bedroom Owl</h1>
-          <p class="intro">Welcome to my bedroom! Make yourself at home.</p>
-          <p id="time-greeting" class="time-greeting"></p>
-        </div>
+        
+<div class="hero-copy">
+  <p class="eyebrow">Official Website</p>
+  <h1 id="site-title">Bedroom Owl</h1>
+  <p class="intro">Welcome to my bedroom! Make yourself at home.</p>
+  <p id="time-greeting" class="time-greeting"></p>
+
+  <!-- デジタル時計 -->
+
+  <div class="bedroom-clock">
+    <p id="clock-date" class="clock-date"></p>
+    <p id="clock-time" class="clock-time"></p>
+    <p class="clock-label">LOCAL TIME</p>
+  </div>
+
+</div>
+
       </div>
     </section>
 
@@ -299,17 +310,7 @@ const currentHour = new Date().getHours();
 const greeting = document.getElementById("time-greeting");
 
 
-<!-- デジタル時計 -->
 
-<div class="bedroom-clock">
-
-  <p id="clock-date" class="clock-date"></p>
-
-  <p id="clock-time" class="clock-time"></p>
-
-  <p class="clock-label">LOCAL TIME</p>
-
-</div>
 
 
 if (currentHour >= 5 && currentHour < 11) {

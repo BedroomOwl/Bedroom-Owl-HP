@@ -718,8 +718,10 @@ footer,
 @media (max-width: 640px) {
   .hero-row .avatar-frame {
     align-self: flex-start;
-    margin-top: 0px;
-    transform: translateY(-10px);
+    position: relative;
+    margin-top: 0;
+    top: -30px;
+    transform: none;
   }
 }
 

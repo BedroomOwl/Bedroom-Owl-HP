@@ -732,7 +732,14 @@ body.secret-room {
   min-height: 100vh;
 
   background-color: #10151f;
-  background-image: url("images/secret.png");
+
+  background-image:
+    linear-gradient(
+      rgba(0, 0, 0, 0.4),
+      rgba(0, 0, 0, 0.4)
+    ),
+    url("images/secret.png");
+
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;

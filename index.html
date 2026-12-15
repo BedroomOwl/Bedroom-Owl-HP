@@ -260,30 +260,6 @@
     document.getElementById("year").textContent = new Date().getFullYear();
 
 
-// フェードイン演出
-
-const fadeElements = document.querySelectorAll(
-  ".hero-copy, .section, #information"
-);
-
-if ("IntersectionObserver" in window) {
-  const fadeObserver = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          fadeObserver.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.1 }
-  );
-
-  fadeElements.forEach((element) => {
-    element.classList.add("fade-in");
-    fadeObserver.observe(element);
-  });
-}
 
 
 // 時間帯別メッセージ

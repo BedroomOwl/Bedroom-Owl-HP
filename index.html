@@ -350,5 +350,86 @@ lightToggle.addEventListener("click", () => {
 });
 
   </script>
+
+<!-- 隠しメッセージ -->
+
+<div class="secret-area">
+
+  <div id="secret-message"
+       class="secret-message"
+       role="status"></div>
+
+  <button id="secret-button"
+          class="secret-button"
+          type="button"
+          aria-label="秘密のメッセージ">
+
+    <img src="images/secret.png"
+         alt=""
+         class="secret-image">
+
+  </button>
+
+</div>
+
+<script>
+
+// 隠しメッセージの一覧
+
+const secretMessages = [
+  "今を噛み締めて笑おうね",
+  "今日もお疲れさまです。",
+  "マイ スウィート個人事業主",
+  "作曲中です...",
+  "十全です...",
+  "秘密は甘いもの...",
+  "Bedroom Owlって変な名前だよね わかる",
+  "Zzz..."
+];
+
+const secretButton =
+  document.getElementById("secret-button");
+
+const secretMessage =
+  document.getElementById("secret-message");
+
+let lastMessage = -1;
+let secretTimer;
+
+// 画像をクリックしたとき
+
+secretButton.addEventListener("click", () => {
+
+  let randomIndex;
+
+  do {
+    randomIndex = Math.floor(
+      Math.random() * secretMessages.length
+    );
+  } while (
+    randomIndex === lastMessage &&
+    secretMessages.length > 1
+  );
+
+  lastMessage = randomIndex;
+
+  secretMessage.textContent =
+    secretMessages[randomIndex];
+
+  secretMessage.classList.add("show");
+
+  clearTimeout(secretTimer);
+
+  // 5秒後にメッセージを消す
+
+  secretTimer = setTimeout(() => {
+    secretMessage.classList.remove("show");
+  }, 5000);
+
+});
+
+</script>
+
+
 </body>
 </html>

@@ -55,7 +55,7 @@
     .cover-image { display: block; width: 100%; height: 100%; object-fit: cover; }
     .hero { padding: 28px 0 48px; }
     .hero-row { display: flex; align-items: center; gap: 24px; }
-    .avatar-frame { width: 88px; height: 88px; flex: 0 0 88px; overflow: hidden; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); }
+    .avatar-frame { width: 120px; height: 120px; flex: 0 0 120px; overflow: hidden; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); }
     .avatar-frame[hidden] { display: none; }
     .profile-avatar { display: block; width: 100%; height: 100%; object-fit: cover; image-rendering: auto; }
     .hero-copy { min-width: 0; }
@@ -94,7 +94,7 @@
       .cover-frame { height: 150px; margin-bottom: 28px; }
       .hero { padding: 18px 0 32px; }
       .hero-row { gap: 16px; }
-      .avatar-frame { width: 64px; height: 64px; flex-basis: 64px; }
+      .avatar-frame { width: 85px; height: 85px; flex-basis: 85px; }
       .intro { font-size: 20px; }
       .social-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
       .social-link { min-height: 76px; padding: 13px 14px; }

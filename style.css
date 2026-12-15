@@ -725,4 +725,68 @@ footer,
   }
 }
 
+/* 秘密の部屋 */
+
+body.secret-room {
+  min-height: 100vh;
+  background: radial-gradient(
+    ellipse at top,
+    #26354b,
+    #10151f 75%
+  );
+}
+
+.secret-room-main {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.secret-room-label {
+  color: #8bbbd5;
+  font-size: 12px;
+  letter-spacing: 0.2em;
+}
+
+.secret-room-main h1 {
+  margin: 24px 0;
+  font-size: 48px;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+}
+
+.secret-room-card {
+  margin: 24px 0;
+  padding: 30px 20px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid #344054;
+  border-radius: 12px;
+}
+
+.secret-room-card h2 {
+  color: #8bbbd5;
+  font-weight: 400;
+}
+
+.secret-room-card p {
+  color: #a1adbf;
+  font-size: 14px;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 640px) {
+
+  .secret-room-main {
+    padding: 50px 20px;
+  }
+
+  .secret-room-main h1 {
+    font-size: 32px;
+  }
+
+}
+
+
   

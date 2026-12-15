@@ -55,13 +55,13 @@
     .cover-image { display: block; width: 100%; height: 100%; object-fit: cover; }
     .hero { padding: 28px 0 48px; }
     .hero-row { display: flex; align-items: center; gap: 24px; }
-    .avatar-frame { width: 88px; height: 88px; flex: 0 0 88px; overflow: hidden; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); }
+    .avatar-frame { width: 120px; height: 120px; flex: 0 0 120px; overflow: hidden; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); }
     .avatar-frame[hidden] { display: none; }
     .profile-avatar { display: block; width: 100%; height: 100%; object-fit: cover; }
     .hero-copy { min-width: 0; }
     .eyebrow { margin: 0 0 12px; color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
     h1 { margin: 0; font-size: clamp(42px, 8vw, 72px); line-height: 1.08; letter-spacing: -.055em; font-weight: 720; }
-    .intro { max-width: 600px; margin: 20px 0 0; color: var(--muted); font-size: 18px; }
+    .intro { max-width: 600px; margin: 20px 0 0; color: #0000; font-size: 24px; }
     .section { margin-top: 28px; }
     .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
     h2 { margin: 0; font-size: 21px; line-height: 1.3; letter-spacing: -.025em; }
@@ -94,8 +94,8 @@
       .cover-frame { height: 150px; margin-bottom: 28px; }
       .hero { padding: 18px 0 32px; }
       .hero-row { gap: 16px; }
-      .avatar-frame { width: 64px; height: 64px; flex-basis: 64px; }
-      .intro { font-size: 16px; }
+      .avatar-frame { width: 85px; height: 85px; flex-basis: 85px; }
+      .intro { font-size: 20px; }
       .social-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
       .social-link { min-height: 76px; padding: 13px 14px; }
       .section-heading { align-items: flex-start; flex-direction: column; gap: 4px; }

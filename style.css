@@ -707,7 +707,7 @@ footer,
 /* プロフィールアイコンの位置調整 */
 
 .avatar-frame {
-  transform: translateY(-30px);
+  transform: translateY(-40px);
 }
 
   

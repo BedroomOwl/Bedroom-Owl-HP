@@ -755,7 +755,7 @@ body.secret-room {
 }
 
 .secret-room-label {
-  color: #8bbbd5;
+  color: #ffffff;
   font-size: 12px;
   letter-spacing: 0.2em;
 }
@@ -771,17 +771,17 @@ body.secret-room {
   margin: 24px 0;
   padding: 30px 20px;
   background: rgba(255, 255, 255, 0.04);
-  border: 1px solid #344054;
+  border: 1px solid #ffffff;
   border-radius: 12px;
 }
 
 .secret-room-card h2 {
-  color: #8bbbd5;
+  color: #ffffff;
   font-weight: 400;
 }
 
 .secret-room-card p {
-  color: #a1adbf;
+  color: #ffffff;
   font-size: 14px;
 }
 

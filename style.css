@@ -719,7 +719,7 @@ footer,
   .hero-row .avatar-frame {
     align-self: flex-start;
     margin-top: 0px;
-    transform: translateY(-20px);
+    transform: translateY(-15px);
   }
 }
 

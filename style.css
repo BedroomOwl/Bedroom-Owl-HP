@@ -706,9 +706,9 @@ footer,
 
 /* プロフィールアイコンの位置調整 */
 
-.avatar-frame {
-  position: relative;
-  top: -40px;
+.hero-row .avatar-frame {
+  align-self: flex-start;
+  margin-top: 20px;
 }
 
 

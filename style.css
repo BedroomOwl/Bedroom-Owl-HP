@@ -738,7 +738,7 @@ body.secret-room {
       rgba(0, 0, 0, 0.4),
       rgba(0, 0, 0, 0.4)
     ),
-    url("images/secret.png");
+    url("images/secretbackground.png");
 
   background-size: cover;
   background-position: center;

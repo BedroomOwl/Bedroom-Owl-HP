@@ -800,4 +800,47 @@ body.secret-room {
 }
 
 
+/* シークレットギャラリー音楽プレイヤー */
+
+.secret-track {
+  margin-top: 24px;
+  padding: 20px;
+
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+.secret-track h3 {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.secret-track p {
+  margin: 0 0 16px;
+  font-size: 13px;
+}
+
+.secret-track audio {
+  display: block;
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 640px) {
+  .secret-track {
+    padding: 12px;
+  }
+
+  .secret-track h3 {
+    font-size: 14px;
+  }
+}
+
+
   

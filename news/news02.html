@@ -9,6 +9,15 @@
 
 <body>
 
+  <script>
+    const savedLightMode = localStorage.getItem("lightMode");
+
+    document.body.classList.toggle(
+      "dark-mode",
+      savedLightMode === "dark"
+    );
+  </script>
+
   <main class="news-detail">
 
     <h1>「ミルク色ナースコール」配信開始のお知らせ</h1>

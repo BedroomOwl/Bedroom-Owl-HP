@@ -700,5 +700,56 @@ setInterval(updateRoomStatus, 1000);
 
 </script>
 
+<!-- Studioへの秘密の入口 -->
+
+<script>
+
+let studioClickCount = 0;
+
+const studioEntrance =
+  document.querySelector(".bedroom-clock");
+
+
+// 消灯・点灯を切り替えたらリセット
+
+document.getElementById("light-toggle")
+  .addEventListener("click", () => {
+
+    studioClickCount = 0;
+
+  });
+
+
+// 時計をクリックしたとき
+
+studioEntrance.addEventListener("click", () => {
+
+  const isDark =
+    document.body.classList.contains("dark-mode");
+
+  // 点灯中は移動できない
+
+  if (!isDark) {
+
+    studioClickCount = 0;
+    return;
+
+  }
+
+  studioClickCount++;
+
+
+  // 5回クリックでStudioへ移動
+
+  if (studioClickCount >= 5) {
+
+    window.location.href = "studio.html";
+
+  }
+
+});
+
+</script>
+
 </body>
 </html>

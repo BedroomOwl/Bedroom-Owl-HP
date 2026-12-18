@@ -922,4 +922,174 @@ body.secret-room {
 }
 
 
+/* =========================
+   Studio - 作業部屋
+========================= */
+
+body.studio-room {
+  min-height: 100vh;
+
+  background-color: #10151f;
+
+  background-image:
+    linear-gradient(
+      rgba(0, 0, 0, 0.45),
+      rgba(0, 0, 0, 0.45)
+    ),
+    url("images/secretbackground.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+
+/* ページ全体 */
+
+.studio-main {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.studio-label {
+  color: #ffffff;
+  font-size: 12px;
+  letter-spacing: 0.2em;
+}
+
+.studio-main h1 {
+  margin: 24px 0;
+  font-size: 48px;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+}
+
+
+/* 各コンテンツのカード */
+
+.studio-card {
+  margin: 24px 0;
+  padding: 30px 20px;
+
+  background: rgba(15, 22, 35, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+
+  backdrop-filter: blur(8px);
+}
+
+.studio-card h2 {
+  color: #b8d6e8;
+  font-weight: 400;
+}
+
+.studio-card p {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+
+/* 制作状況 */
+
+.studio-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.studio-status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #65b98c;
+  animation: status-pulse 3s infinite;
+}
+
+
+/* 制作環境 */
+
+.studio-equipment {
+  margin-top: 24px;
+  text-align: left;
+}
+
+.studio-equipment > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+
+  border-bottom:
+    1px solid rgba(255, 255, 255, 0.15);
+
+  font-size: 14px;
+}
+
+.studio-equipment span:first-child {
+  color: #a1adbf;
+}
+
+
+/* 作曲日誌 */
+
+.studio-log {
+  margin-top: 20px;
+  padding: 16px;
+  text-align: left;
+
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+}
+
+.studio-log .studio-log-date {
+  color: #8bbbd5;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+}
+
+
+/* 秘密の入口となる時計 */
+
+body.dark-mode .bedroom-clock {
+  cursor: pointer;
+}
+
+
+/* スマートフォン対応 */
+
+@media (max-width: 640px) {
+
+  body.studio-room {
+    background-attachment: scroll;
+  }
+
+  .studio-main {
+    padding: 50px 20px;
+  }
+
+  .studio-main h1 {
+    font-size: 32px;
+  }
+
+  .studio-card {
+    padding: 24px 16px;
+  }
+
+  .studio-equipment > div {
+    font-size: 12px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .studio-status-dot {
+    animation: none;
+  }
+}
+
+
   

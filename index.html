@@ -54,6 +54,21 @@
     <p id="clock-time" class="clock-time"></p>
     <p class="clock-label">LOCAL TIME</p>
   </div>
+  
+<!-- 在室状況 -->
+
+<div class="room-status">
+
+  <p class="room-status-label">ROOM STATUS</p>
+
+  <div class="room-status-row">
+    <span id="status-dot" class="status-dot"></span>
+    <span id="status-text"></span>
+  </div>
+
+  <p id="status-message"></p>
+
+</div>
 
 </div>
 
@@ -573,6 +588,59 @@ document.getElementById("secret-button")
     }
 
   });
+
+</script>
+
+<script>
+
+// 現在の在室状況
+const roomStatus = "composing";
+
+// 在室状況の設定
+const roomStatuses = {
+
+  composing: {
+    text: "Composing / 作曲中",
+    color: "#65b98c",
+    message: "作曲中です..."
+  },
+
+  online: {
+    text: "In my bedroom / 在室中",
+    color: "#65b98c",
+    message: "ゆっくりしてってね。"
+  },
+
+  break: {
+    text: "Taking a break / 休憩中",
+    color: "#d8ad65",
+    message: "Zzz..."
+  },
+
+  away: {
+    text: "Away / 外出中",
+    color: "#929ba8",
+    message: "散歩中です。"
+  },
+
+  sleeping: {
+    text: "Sleeping / 就寝中",
+    color: "#9394d6",
+    message: "寝ております。おこさないでね。"
+  }
+
+};
+
+const currentStatus = roomStatuses[roomStatus];
+
+document.getElementById("status-text")
+  .textContent = currentStatus.text;
+
+document.getElementById("status-message")
+  .textContent = currentStatus.message;
+
+document.getElementById("status-dot")
+  .style.backgroundColor = currentStatus.color;
 
 </script>
 

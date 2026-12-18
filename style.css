@@ -842,5 +842,84 @@ body.secret-room {
   }
 }
 
+/* 在室状況 */
+
+.room-status {
+  display: inline-block;
+  min-width: 220px;
+  max-width: 100%;
+  margin-top: 20px;
+  padding: 12px 18px;
+
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.room-status-label {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+}
+
+.room-status-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #65b98c;
+  animation: status-pulse 3s infinite;
+}
+
+#status-text {
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+#status-message {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* ゆっくり明滅する演出 */
+
+@keyframes status-pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.35;
+  }
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 640px) {
+  .room-status {
+    min-width: 0;
+    padding: 10px 14px;
+  }
+
+  #status-text {
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .status-dot {
+    animation: none;
+  }
+}
+
 
   

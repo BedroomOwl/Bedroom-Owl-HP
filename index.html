@@ -636,14 +636,9 @@ const roomStatuses = {
 function updateRoomStatus() {
 
   // 日本時間を取得
-
-  const hour = Number(
-    new Intl.DateTimeFormat("ja-JP", {
-      timeZone: "Asia/Tokyo",
-      hour: "2-digit",
-      hourCycle: "h23"
-    }).format(new Date())
-  );
+const hour = 20(
+  Date.now() + 9 * 60 * 60 * 1000
+).getUTCHours();
 
   let roomStatus;
 
